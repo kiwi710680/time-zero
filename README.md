@@ -17,6 +17,7 @@
 - [時間高原：同一個主題，用地形再講一次](https://kiwi710680.github.io/time-plateau/)
 - [擺平：AIPW、TMLE、DML 為什麼是一家人](https://kiwi710680.github.io/hanging-balance/)
 - [因人而異：異質處理效果的方法怎麼來的](https://kiwi710680.github.io/who-benefits/)
+- [看不見的風：沒量到的干擾因子，怎麼辦？](https://kiwi710680.github.io/unseen-wind/)
 
 整個網頁就是一個 `index.html`，下載後離線也能開。建議用電腦看。
 
